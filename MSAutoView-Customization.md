@@ -1,1 +1,1 @@
-Welcome to the MSAutoView wiki!
+## Minimal Configuration
